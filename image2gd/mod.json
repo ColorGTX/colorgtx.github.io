@@ -1,0 +1,24 @@
+{
+  "geode": "4.0.0",
+  "gd": "*",
+  "id": "hannaa-ka.image2gd",
+  "name": "Image to Objects",
+  "version": "v0.1.0",
+  "developer": "hannaa-ka",
+  "description": "Рисует картинку объектами-декорациями GD (без хитбоксов) прямо в редакторе.",
+  "settings": {
+    "objects":       { "type": "int",   "name": "Объектов",              "default": 3000, "min": 100, "max": 40000 },
+    "tries":         { "type": "int",   "name": "Кандидатов на шаг",     "default": 25,   "min": 5,   "max": 200 },
+    "sprites":       { "type": "int",   "name": "Сколько разных декораций использовать", "default": 120, "min": 5, "max": 600 },
+    "colors":        { "type": "int",   "name": "Цветов (каналов)",      "default": 32,   "min": 2,   "max": 200 },
+    "start_channel": { "type": "int",   "name": "Начальный канал цвета", "default": 1,    "min": 1,   "max": 700 },
+    "resolution":    { "type": "int",   "name": "Ширина расчёта (px)",   "default": 160,  "min": 48,  "max": 400 },
+    "width_blocks":  { "type": "int",   "name": "Ширина результата (блоков)", "default": 60, "min": 5, "max": 500 },
+    "min_px":        { "type": "float", "name": "Мин. размер объекта (px расчёта)", "default": 2.0, "min": 1.0, "max": 20.0 },
+    "max_frac":      { "type": "float", "name": "Макс. размер (доля ширины)", "default": 0.5, "min": 0.05, "max": 1.0 },
+    "rot_step":      { "type": "int",   "name": "Шаг поворота (0 = любой)", "default": 0, "min": 0, "max": 180 },
+    "start_x":       { "type": "int",   "name": "Позиция X",             "default": 0,    "min": -100000, "max": 100000 },
+    "start_y":       { "type": "int",   "name": "Позиция Y",             "default": 0,    "min": -100000, "max": 100000 },
+    "z_layer":       { "type": "int",   "name": "Z-слой (3=B1, 5=T1, -1=B3)", "default": 3, "min": -5, "max": 11 }
+  }
+}
